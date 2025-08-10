@@ -1,0 +1,163 @@
+/* Fullscreen center alignment */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0a0a0a, #043898);
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* Title */
+.title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* Card container */
+.card {
+    background: rgb(125, 52, 52);
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Counter buttons container */
+.counter-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* Counter buttons base */
+.counter-controls button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: white;
+}
+
+/* Minus button red */
+.counter-controls button:first-child {
+    background-color: #1404f8;
+}
+
+.counter-controls button:first-child:hover {
+    background-color: #1807fe;
+}
+
+/* Plus button green */
+.counter-controls button:last-child {
+    background-color: #05b32e;
+}
+
+.counter-controls button:last-child:hover {
+    background-color: #047b20;
+}
+
+/* Add button */
+.add-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: #0056b3;
+}
+
+/* List header */
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Reset & sort buttons */
+.list-buttons button {
+    padding: 4px 8px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.reset-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.reset-btn:hover {
+    background-color: #b02a37;
+}
+
+.sort-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.sort-btn:hover {
+    background-color: #0056b3;
+}
+
+/* List items */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+ul li {
+    background-color: #ccdff3;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul li button {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Total count */
+.total {
+    color: #007bff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Highlight styles */
+.highest {
+    background-color: #c8f7c5 !important;
+}
+
+.lowest {
+    background-color: #fddede !important;
+}
